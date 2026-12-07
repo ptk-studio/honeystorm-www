@@ -31,6 +31,6 @@ h2.section:after{content:"";flex:1;height:2px;background:var(--line)}
 .video a{color:var(--fg)}
 form textarea,form input[type=email]{color:var(--fg)!important}
 footer{border-top:2px solid var(--line)!important;color:var(--mut)!important;margin-top:3rem!important;padding-top:1rem}
-footer a{color:inherit;display:inline-block;min-height:44px;line-height:44px}
+footer a{color:inherit;display:inline-flex!important;align-items:center;min-height:44px!important;padding:0 .5rem 0 0!important;line-height:1.2!important}
 button.linkish{color:var(--fg)!important;background:none!important;text-decoration:underline;text-decoration-color:var(--ac);text-decoration-thickness:2px;min-height:44px}
 @media (max-width:760px){.hs-top{padding-bottom:14px;clip-path:polygon(0 0,100% 0,100% calc(100% - 14px),0 100%)}}
