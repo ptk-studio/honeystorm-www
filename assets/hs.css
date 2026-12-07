@@ -1,0 +1,16 @@
+/* honeystorm.com, direction E "Storm Front" (D75, PVTI_lADOD779R84BullCzhPNrxE). Shared base: tokens, top bar, footer. */
+:root{--bg:#e8edf4;--fg:#0b1730;--mut:#0b1730c4;--line:#0b173033;--hb:#0b1730;--hf:#f4f7fb;--hm:#f4f7fbc4;--ac:#ffb800;--on:#0b1730;--acx:#8a5200;--card:#f7f9fc;
+--sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#070d1c;--fg:#eef3fb;--mut:#eef3fbc4;--line:#eef3fb33;--hb:#101a35;--hf:#f4f7fb;--hm:#f4f7fbc4;--ac:#ffc21a;--on:#070d1c;--acx:#ffc21a;--card:#0e1730}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--sans);line-height:1.45;overflow-x:hidden}
+.hs-bar{position:relative;max-width:1180px;margin:0 auto;padding:22px 32px;display:flex;justify-content:space-between;align-items:center}
+.hs-lg{min-height:44px;font-weight:900;letter-spacing:.14em;font-size:15px;display:flex;align-items:center;gap:10px;color:var(--hf);text-decoration:none;text-transform:uppercase}
+.hs-lg b{color:var(--ac);font-weight:900}.hs-lg svg{color:var(--ac)}
+.hs-nv{display:flex;gap:6px}
+.hs-nv a{min-height:44px;padding:0 16px;display:flex;align-items:center;font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;border:2px solid #f4f7fb55;border-radius:6px;color:var(--hf);text-decoration:none}
+.hs-nv a:hover,.hs-nv a:focus-visible{border-color:var(--ac)}
+.ft{max-width:1180px;margin:80px auto 0;padding:26px 32px 40px;border-top:2px solid var(--line);display:flex;gap:18px;flex-wrap:wrap;font-size:14px;color:var(--mut)}
+.ft a{display:inline-block;line-height:44px;text-decoration:underline;color:inherit}
+.ft span{display:inline-block;line-height:44px}
+@media (max-width:760px){.hs-bar{padding:14px 20px}.hs-nv a.opt{display:none}.ft{padding:22px 20px 32px;margin-top:48px}}
